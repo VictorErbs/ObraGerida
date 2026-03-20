@@ -1,0 +1,20 @@
+{
+  "name": "obragerida",
+  "version": "0.1.0",
+  "private": true,
+  "description": "App de gestão de obras para engenheiros e equipe",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "api": "npm run start:dev --workspace=apps/api",
+    "mobile": "npm run start --workspace=apps/mobile",
+    "shared:build": "npm run build --workspace=packages/shared",
+    "lint": "eslint . --ext .ts,.tsx",
+    "format": "prettier --write \"**/*.{ts,tsx,json,md}\""
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
